@@ -1,5 +1,7 @@
 # Champions’ World Academy
 
+[![CI](https://github.com/anujxsrivastava/Champions-World-Academy/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anujxsrivastava/Champions-World-Academy/actions/workflows/ci.yml)
+
 A static school website where families can compare batches, review fees and find admissions information.
 
 ## Preview
